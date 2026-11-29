@@ -1,0 +1,13 @@
+# Geheimen: nooit naar GitHub
+.env
+.env.*
+!.env.example
+
+# Gemaakt door npm en Next.js
+node_modules/
+.next/
+out/
+.vercel/
+
+# Systeembestanden
+.DS_Store
