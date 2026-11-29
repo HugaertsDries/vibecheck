@@ -21,6 +21,7 @@ Codex leest dit bestand rechtstreeks, Claude Code via `CLAUDE.md`. De technische
 - Lees `docs/merk.md` en bekijk `public/brand` aan het begin van elke taak opnieuw. Ga niet uit van wat je eerder zag: de gebruiker kan intussen bestanden toegevoegd hebben.
 - Alles in `public/brand` mag je gebruiken. Vraag niet naar wat in `docs/merk.md` of `public/brand` staat.
 - Ontbreekt er iets, vraag dan eerst alleen dat. Zet het antwoord in `docs/merk.md` en maak pas daarna een plan.
+- PNG's maak je van de SVG's met het npm-pakket `sharp`; vraag eerst akkoord om het te installeren. Bevat een logo-SVG `<text>`, zet de letters dan om naar paden, zodat het logo overal hetzelfde toont. Lukt dat niet, meld dan dat het font kan afwijken.
 
 ## Mappenstructuur
 
@@ -52,7 +53,7 @@ Maak in de hoofdmap geen andere mappen of losse bestanden dan hieronder, tenzij 
 ## Logboek
 
 - Het logboek staat in `docs/logboek.md`. Voeg na elke prompt van de gebruiker één rij toe, ook als je alleen een plan maakte, een vraag beantwoordde of om meer informatie vroeg.
-- Vul per rij in: de datum van vandaag, de stap, de prompt van de gebruiker volledig en letterlijk (niet samenvatten), wat je deed, en de fouten die opdoken met hun oplossing.
+- Vul per rij in: de datum van vandaag, de stap, de prompt van de gebruiker volledig en letterlijk (niet samenvatten, ook als hij lang is of tekst bevat die al elders in het logboek staat), wat je deed, en de fouten die opdoken met hun oplossing.
 - Brengt de gebruiker prompts mee uit een chat, zoals voor het merk, zet die dan in de bestaande rijen "Merk: …", met de datum van vandaag. Vraag ernaar als hij ze niet meegeeft.
 
 Next.js voegt onderaan dit bestand soms zelf een blok met afspraken toe. Laat dat staan; het mag mee in een commit.
