@@ -8,7 +8,7 @@
 
 set -u
 
-KIT_REPO="JOUW-GITHUB-NAAM/vibecheck"
+KIT_REPO="HugaertsDries/vibecheck"
 KIT_URL="https://github.com/$KIT_REPO.git"
 TEMPLATE_REPO="ddeckmyn/DD_newssite_template"
 SITE_NAME="website"

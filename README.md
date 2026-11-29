@@ -11,7 +11,7 @@ Heb je nog geen GitHub-account? Maak er eerst een op [github.com/signup](https:/
 Open Terminal (⌘ + spatie, typ *Terminal*, Enter), plak deze regel en druk op Enter:
 
 ```bash
-bash -c "$(curl -fsSL https://raw.githubusercontent.com/JOUW-GITHUB-NAAM/vibecheck/main/setup.sh)"
+bash -c "$(curl -fsSL https://raw.githubusercontent.com/HugaertsDries/vibecheck/main/setup.sh)"
 ```
 
 Onderweg vraagt het script een paar dingen:
