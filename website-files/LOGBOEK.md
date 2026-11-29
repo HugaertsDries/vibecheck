@@ -6,4 +6,4 @@ Zet nooit een sleutel, token of wachtwoord in dit logboek.
 
 | Datum | Stap | Prompt of handeling (letterlijk) | Resultaat | Fout en oplossing |
 | --- | --- | --- | --- | --- |
-|  | Installatie | Setup-script van de nieuwssite-starter gestart | Git, Node.js, GitHub CLI en deze repository klaargezet |  |
+|  | Installatie | vibecheck (setup-script) gestart | Git, Node.js, GitHub CLI en deze repository klaargezet |  |

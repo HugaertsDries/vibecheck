@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Nieuwssite starter: zet een MacBook klaar voor de nieuwssite-opdracht.
+# vibecheck: zet een MacBook klaar om te vibecoden (nu: de nieuwssite-opdracht).
 #
 #   bash setup.sh           installeert wat ontbreekt en zet alles klaar
 #   bash setup.sh --check   controleert alleen, verandert niets
@@ -8,12 +8,12 @@
 
 set -u
 
-KIT_REPO="JOUW-GITHUB-NAAM/nieuwssite-starter"
+KIT_REPO="JOUW-GITHUB-NAAM/vibecheck"
 KIT_URL="https://github.com/$KIT_REPO.git"
 TEMPLATE_REPO="ddeckmyn/DD_newssite_template"
 SITE_NAME="website"
 WORK_DIR="$HOME/Vibecoding"
-KIT_DIR="$WORK_DIR/nieuwssite-starter"
+KIT_DIR="$WORK_DIR/vibecheck"
 SITE_DIR="$WORK_DIR/$SITE_NAME"
 MIN_NODE=20
 
@@ -53,7 +53,7 @@ install_pkg() {
   hash -r
 }
 
-printf '%sNieuwssite starter%s\n' "$B" "$N"
+printf '%svibecheck%s\n' "$B" "$N"
 if [ "$CHECK" = 1 ]; then
   info "Controle: er wordt niets veranderd."
 else
@@ -166,7 +166,7 @@ else
   fi
 fi
 
-step "7. Map Vibecoding en deze starter"
+step "7. Map Vibecoding en vibecheck"
 if [ -d "$WORK_DIR" ]; then
   ok "$WORK_DIR"
 elif [ "$CHECK" = 1 ]; then
@@ -176,12 +176,12 @@ else
 fi
 if [ -d "$KIT_DIR/.git" ]; then
   [ "$CHECK" = 1 ] || git -C "$KIT_DIR" pull -q --ff-only \
-    || warn "De starter kon niet bijgewerkt worden; je werkt verder met de versie die je hebt."
+    || warn "vibecheck kon niet bijgewerkt worden; je werkt verder met de versie die je hebt."
   ok "$KIT_DIR"
 elif [ "$CHECK" = 1 ]; then
-  miss "De starter staat nog niet in $KIT_DIR"
+  miss "vibecheck staat nog niet in $KIT_DIR"
 else
-  git clone -q "$KIT_URL" "$KIT_DIR" || stop "Ik kon de starter niet downloaden van $KIT_URL."
+  git clone -q "$KIT_URL" "$KIT_DIR" || stop "Ik kon vibecheck niet downloaden van $KIT_URL."
   ok "$KIT_DIR"
 fi
 

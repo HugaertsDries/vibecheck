@@ -1,6 +1,8 @@
-# Nieuwssite starter
+# vibecheck
 
-Zet je MacBook in één keer klaar voor de opdracht *Vibecoding 2 – een nieuwssite bouwen*. Daarna bouw je de site zelf, met Codex of met Claude Code.
+Is je MacBook klaar om te vibecoden? Eén script installeert wat ontbreekt en zet je project klaar.
+
+Nu ingesteld op de opdracht *Vibecoding 2 – een nieuwssite bouwen*. De site bouw je daarna zelf, met Codex of met Claude Code.
 
 ## 1. Start het script
 
@@ -9,7 +11,7 @@ Heb je nog geen GitHub-account? Maak er eerst een op [github.com/signup](https:/
 Open Terminal (⌘ + spatie, typ *Terminal*, Enter), plak deze regel en druk op Enter:
 
 ```bash
-bash -c "$(curl -fsSL https://raw.githubusercontent.com/JOUW-GITHUB-NAAM/nieuwssite-starter/main/setup.sh)"
+bash -c "$(curl -fsSL https://raw.githubusercontent.com/JOUW-GITHUB-NAAM/vibecheck/main/setup.sh)"
 ```
 
 Onderweg vraagt het script een paar dingen:
@@ -22,7 +24,7 @@ Onderweg vraagt het script een paar dingen:
 
 1. Het installeert Git, Node.js (LTS) en GitHub CLI als die ontbreken.
 2. Je logt in bij GitHub, en Git krijgt je GitHub-naam.
-3. Het maakt de map `Vibecoding` in je thuismap, met daarin deze starter.
+3. Het maakt de map `Vibecoding` in je thuismap, met daarin `vibecheck`.
 4. Het maakt op GitHub je private repository `website` aan vanuit de template van de docent, en zet ze in `Vibecoding/website`.
 5. Het zet daarin werkafspraken voor Codex en Claude Code (`AGENTS.md`, `CLAUDE.md`), je logboek (`LOGBOEK.md`) en een `.gitignore` die geheime bestanden van GitHub weghoudt. Het maakt ook de map `public/brand`.
 6. Het kijkt of de ChatGPT-app of Claude op je laptop staat.
@@ -30,7 +32,7 @@ Onderweg vraagt het script een paar dingen:
 Wat al klaar is, slaat het script over: je kan het gerust opnieuw starten. Alleen controleren, zonder iets te veranderen:
 
 ```bash
-bash ~/Vibecoding/nieuwssite-starter/setup.sh --check
+bash ~/Vibecoding/vibecheck/setup.sh --check
 ```
 
 ## 3. Wat je daarna zelf doet
