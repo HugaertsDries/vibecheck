@@ -39,7 +39,7 @@ bash ~/Vibecoding/vibecheck/setup.sh --check
 
 - [ ] Log in in de ChatGPT-app (Codex) of in Claude (Claude Code).
 - [ ] Maak een Vercel-account via [vercel.com/signup](https://vercel.com/signup) met *Continue with GitHub* en het gratis Hobby-plan.
-- [ ] Zet `logo.svg`, `logo.png` en `favicon.png` in `Vibecoding/website/public/brand`.
+- [ ] Maak je merk met prompt 1 en 2 uit [PROMPTS.md](PROMPTS.md), in de gewone chat. Met prompt 4 zet je agent het in je project.
 - [ ] Open de map `Vibecoding/website` in Codex (*Bestand* > *Map openen*) of in Claude Code.
 - [ ] Werk met de prompts uit [PROMPTS.md](PROMPTS.md). Je agent zet je merkkeuzes in `docs/merk.md` en houdt `docs/logboek.md` bij; lees beide na.
 

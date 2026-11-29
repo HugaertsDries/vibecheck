@@ -27,12 +27,12 @@ Vat tot slot al mijn keuzes samen in precies dit formaat:
 - Sfeer (drie woorden):
 ```
 
-Bewaar de SVG-code als `logo.svg` en `favicon.svg` in `Vibecoding/website/public/brand`. Heb je alleen SVG-bestanden? Vraag je agent in prompt 4 om er transparante PNG's van te maken.
+Kopieer de SVG-code van het logo en de favicon: die plak je in prompt 4. Maakte je je logo in Canva of een ander programma? Zet de bestanden dan zelf in `Vibecoding/website/public/brand`.
 
 ## 3. Controle bij de start (agent)
 
 ```text
-Controleer in welke projectmap je werkt en of je AGENTS.md hebt gelezen. Vertel wat er in docs/merk.md en public/brand staat. Verander nog niets aan het project.
+Controleer in welke projectmap je werkt en of je AGENTS.md hebt gelezen. Vertel wat er in docs/merk.md en public/brand staat. Verander nog niets aan het project, behalve het logboek.
 ```
 
 ## 4. Merk vastleggen (agent)
@@ -41,6 +41,10 @@ Controleer in welke projectmap je werkt en of je AGENTS.md hebt gelezen. Vertel 
 Zet deze merkkeuzes in docs/merk.md:
 
 [plak de samenvatting uit prompt 2]
+
+Bewaar deze SVG-code als public/brand/logo.svg en public/brand/favicon.svg, en maak er transparante PNG's van: logo.png en favicon.png. Staan mijn logo-bestanden al in public/brand, gebruik dan die.
+
+[plak de SVG-code van het logo en de favicon]
 
 Noteer in het logboek ook de prompts die ik in de chat gebruikte:
 

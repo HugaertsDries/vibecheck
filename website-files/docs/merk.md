@@ -15,4 +15,4 @@ Je agent leest dit bestand bij elke taak. Wat hier staat, hoef je in je prompts 
 - Tekstfont:
 - Sfeer (drie woorden):
 
-Logo's en favicon staan in `public/brand`: `logo.svg`, `logo.png` (transparant) en `favicon.png`.
+Logo's en favicon staan in `public/brand`: `logo.svg` en `logo.png` (transparant), `favicon.svg` en `favicon.png`. Een visueel brand board mag als `docs/merk-bord.png` of `docs/merk-bord.html`.

@@ -269,9 +269,9 @@ if [ "$PROBLEMS" = 0 ]; then
   ok "Alles staat klaar."
   info "Nog zelf te doen:"
   info "1. Maak een Vercel-account: https://vercel.com/signup (Continue with GitHub, gratis Hobby-plan)."
-  info "2. Zet logo.svg, logo.png en favicon.png in $SITE_DIR/public/brand."
+  info "2. Maak je merk met prompt 1 en 2 uit $KIT_DIR/PROMPTS.md, in de gewone chat."
   info "3. Open de map $SITE_DIR in Codex (Bestand > Map openen) of in Claude Code."
-  info "4. Werk met de prompts uit $KIT_DIR/PROMPTS.md."
+  info "4. Ga daar verder met prompt 3 en de volgende."
 else
   printf '  %s✘%s Nog %s punt(en) in orde te brengen: zie de rode kruisjes hierboven.\n' "$R" "$N" "$PROBLEMS"
   if [ "$CHECK" = 1 ]; then info "Start het script zonder --check om ze op te lossen."
