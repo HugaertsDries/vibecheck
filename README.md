@@ -26,7 +26,7 @@ Onderweg vraagt het script een paar dingen:
 2. Je logt in bij GitHub, en Git krijgt je GitHub-naam.
 3. Het maakt de map `Vibecoding` in je thuismap, met daarin `vibecheck`.
 4. Het maakt op GitHub je private repository `website` aan vanuit de template van de docent, en zet ze in `Vibecoding/website`.
-5. Het zet daarin werkafspraken voor Codex en Claude Code (`AGENTS.md`, `CLAUDE.md`), je logboek (`LOGBOEK.md`) en een `.gitignore` die geheime bestanden van GitHub weghoudt. Het maakt ook de map `public/brand`.
+5. Het zet daarin werkafspraken voor Codex en Claude Code (`AGENTS.md`, `CLAUDE.md`), een sjabloon voor je merkkeuzes (`docs/merk.md`), je logboek (`docs/logboek.md`) en een `.gitignore` die geheime bestanden van GitHub weghoudt. Het maakt ook de map `public/brand`.
 6. Het kijkt of de ChatGPT-app of Claude op je laptop staat.
 
 Wat al klaar is, slaat het script over: je kan het gerust opnieuw starten. Alleen controleren, zonder iets te veranderen:
@@ -41,7 +41,7 @@ bash ~/Vibecoding/vibecheck/setup.sh --check
 - [ ] Maak een Vercel-account via [vercel.com/signup](https://vercel.com/signup) met *Continue with GitHub* en het gratis Hobby-plan.
 - [ ] Zet `logo.svg`, `logo.png` en `favicon.png` in `Vibecoding/website/public/brand`.
 - [ ] Open de map `Vibecoding/website` in Codex (*Bestand* > *Map openen*) of in Claude Code.
-- [ ] Werk met de prompts uit [PROMPTS.md](PROMPTS.md). Je agent houdt `LOGBOEK.md` bij; lees het na.
+- [ ] Werk met de prompts uit [PROMPTS.md](PROMPTS.md). Je agent zet je merkkeuzes in `docs/merk.md` en houdt `docs/logboek.md` bij; lees beide na.
 
 ## Wat er in deze map staat
 
@@ -49,8 +49,8 @@ bash ~/Vibecoding/vibecheck/setup.sh --check
 | --- | --- |
 | `setup.sh` | Het installatiescript |
 | `PROMPTS.md` | Opdrachten om te kopiëren naar de chat, Codex of Claude Code |
-| `website-files/` | Wat het script in je map `website` zet: `AGENTS.md`, `CLAUDE.md`, `LOGBOEK.md`, `.gitignore` |
+| `website-files/` | Wat het script in je map `website` zet: `AGENTS.md`, `CLAUDE.md`, `docs/merk.md`, `docs/logboek.md`, `.gitignore` |
 
 ## Loopt er iets mis?
 
-Kopieer de volledige uitvoer van het script en stuur ze door. Of plak ze in ChatGPT of Claude met prompt 9 uit `PROMPTS.md`.
+Kopieer de volledige uitvoer van het script en stuur ze door. Of plak ze in ChatGPT of Claude met prompt 10 uit `PROMPTS.md`.

@@ -222,17 +222,20 @@ if [ ! -d "$SITE_DIR/.git" ]; then
   warn "Overgeslagen: je repository staat nog niet op je laptop"
 else
   missing=()
-  for f in AGENTS.md CLAUDE.md LOGBOEK.md .gitignore; do
+  for f in AGENTS.md CLAUDE.md docs/merk.md docs/logboek.md .gitignore; do
     [ -e "$SITE_DIR/$f" ] || missing+=("$f")
   done
   if [ "${#missing[@]}" = 0 ]; then
-    ok "AGENTS.md, CLAUDE.md, LOGBOEK.md en .gitignore staan in $SITE_NAME"
+    ok "AGENTS.md, CLAUDE.md, docs/merk.md, docs/logboek.md en .gitignore staan in $SITE_NAME"
   elif [ "$CHECK" = 1 ]; then
     miss "Ontbreekt in $SITE_NAME: ${missing[*]}"
   else
-    for f in "${missing[@]}"; do cp "$KIT_DIR/website-files/$f" "$SITE_DIR/$f"; done
+    for f in "${missing[@]}"; do
+      mkdir -p "$(dirname "$SITE_DIR/$f")"
+      cp "$KIT_DIR/website-files/$f" "$SITE_DIR/$f"
+    done
     git -C "$SITE_DIR" add "${missing[@]}"
-    git -C "$SITE_DIR" commit -q -m "Werkafspraken voor AI-agents, logboek en .gitignore toegevoegd"
+    git -C "$SITE_DIR" commit -q -m "Werkafspraken voor AI-agents, merk, logboek en .gitignore toegevoegd"
     git -C "$SITE_DIR" push -q || stop "De bestanden staan klaar, maar ik kon ze niet naar GitHub sturen."
     ok "Toegevoegd en naar GitHub gestuurd: ${missing[*]}"
   fi
